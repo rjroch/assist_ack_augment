@@ -1,9 +1,10 @@
 {
   "domain": "assist_ack_augment",
   "name": "Assist Ack Augment",
-  "dependencies": ["assist_pipeline"],
+  "categories": ["ai_voice.voice_assistants"],
   "codeowners": ["@rjroch"],
   "config_flow": true,
+  "dependencies": ["assist_pipeline"],
   "documentation": "https://github.com/rjroch/assist_ack_augment",
   "integration_type": "service",
   "iot_class": "calculated",
