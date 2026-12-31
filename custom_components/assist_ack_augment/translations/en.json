@@ -1,0 +1,82 @@
+{
+  "config": {
+    "abort": {
+      "single_instance_allowed": "Assist Ack Augment is already configured."
+    },
+    "error": {
+      "empty_filter": "Select at least one domain, area, or entity."
+    },
+    "step": {
+      "user": {
+        "title": "Assist Ack Augment",
+        "description": "Choose when Assist should play a beep instead of speaking after a successful local command. Same-area is Home Assistant's built-in behavior.",
+        "data": {
+          "acknowledge_mode": "When to beep"
+        },
+        "data_description": {
+          "acknowledge_mode": "Questions, errors, and LLM replies still speak. Only successful built-in Assist actions can beep."
+        }
+      },
+      "filter": {
+        "title": "Beep allowlist",
+        "description": "Beep only when every targeted entity matches at least one of these lists (domain, area, or entity). Mixed commands still get a spoken reply.",
+        "data": {
+          "acknowledge_domains": "Domains",
+          "acknowledge_areas": "Areas",
+          "acknowledge_entities": "Entities"
+        },
+        "data_description": {
+          "acknowledge_domains": "For example light and switch. You can type any domain.",
+          "acknowledge_areas": "Entities in these areas beep, regardless of domain.",
+          "acknowledge_entities": "These entities always beep, even if their domain and area are not listed."
+        }
+      }
+    }
+  },
+  "options": {
+    "error": {
+      "empty_filter": "Select at least one domain, area, or entity."
+    },
+    "step": {
+      "init": {
+        "title": "Assist Ack Augment",
+        "description": "Choose when Assist should play a beep instead of speaking after a successful local command.",
+        "data": {
+          "acknowledge_mode": "When to beep"
+        },
+        "data_description": {
+          "acknowledge_mode": "Questions, errors, and LLM replies still speak. Only successful built-in Assist actions can beep."
+        }
+      },
+      "filter": {
+        "title": "Beep allowlist",
+        "description": "Beep only when every targeted entity matches at least one of these lists (domain, area, or entity). Mixed commands still get a spoken reply.",
+        "data": {
+          "acknowledge_domains": "Domains",
+          "acknowledge_areas": "Areas",
+          "acknowledge_entities": "Entities"
+        },
+        "data_description": {
+          "acknowledge_domains": "For example light and switch. You can type any domain.",
+          "acknowledge_areas": "Entities in these areas beep, regardless of domain.",
+          "acknowledge_entities": "These entities always beep, even if their domain and area are not listed."
+        }
+      }
+    }
+  },
+  "selector": {
+    "acknowledge_mode": {
+      "options": {
+        "same_area": "Same area as the satellite (Home Assistant default)",
+        "always": "Every successful local action",
+        "filter": "Only selected domains, areas, or entities"
+      }
+    }
+  },
+  "issues": {
+    "pipeline_hook_unavailable": {
+      "title": "Assist Ack Augment could not hook the voice pipeline",
+      "description": "Home Assistant changed an internal Assist pipeline method this integration wraps. Stock same-area beeps still work. Check for an integration update after upgrading Home Assistant."
+    }
+  }
+}

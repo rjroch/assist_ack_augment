@@ -1,0 +1,13 @@
+{
+  "domain": "assist_ack_augment",
+  "name": "Assist Ack Augment",
+  "dependencies": ["assist_pipeline"],
+  "codeowners": ["@rjroch"],
+  "config_flow": true,
+  "documentation": "https://github.com/rjroch/assist_ack_augment",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/rjroch/assist_ack_augment/issues",
+  "single_config_entry": true,
+  "version": "1.0.3"
+}
